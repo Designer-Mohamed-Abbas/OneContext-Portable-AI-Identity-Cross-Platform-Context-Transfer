@@ -12,7 +12,6 @@ Pure Python 3.9+ standard library. No network. 27 tests.
 
 | Slash command | Skill folder | Behaviour |
 |---|---|---|
-| `/onecontext` | `dist/onecontext` | Smart entry: picks export, update or import. Explicit forms: `/onecontext export`, `/onecontext import`, `/onecontext update` (also `تصدير` / `استيراد` / `تحديث`). |
 | `/onecontext-export` | `dist/onecontext-export` | Always exports; with a previous ZIP attached it is an update (history kept, change log). |
 | `/onecontext-import` | `dist/onecontext-import` | Always imports, then offers to save confirmed facts to memory. |
 
