@@ -9,7 +9,7 @@
 
 | الأمر | الفولدر | بيعمل إيه |
 |---|---|---|
-| `/onecontext` | `dist/onecontext` | المدخل الذكي: بيختار export أو import أو update. وتقدر تحدد: `/onecontext export` أو `/onecontext import` أو `/onecontext update`. |
+
 | `/onecontext-export` | `dist/onecontext-export` | بيعمل export دايماً، ولو فيه ZIP قديم يبقى update. |
 | `/onecontext-import` | `dist/onecontext-import` | بيعمل import دايماً، وبعدها بيعرض حفظ المعلومات المؤكدة في الذاكرة. |
 
